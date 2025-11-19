@@ -1,0 +1,17 @@
+server:
+  port: 9001
+
+spring:
+  main:
+    banner-mode: "off"
+     
+logging:
+  level: 
+    root: INFO
+    org.springframework.web: ERROR
+    
+webclient:
+  frankfurter:
+    base-url: https://api.frankfurter.app
+    connection-timeout: 10000
+    read-timeout: 10000
